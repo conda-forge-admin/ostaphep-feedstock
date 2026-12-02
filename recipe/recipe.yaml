@@ -32,9 +32,9 @@ requirements:
     - python
     - gsl
     - blis
-    - libblas * *openblas
-    - libcblas * *openblas
-    - liblapack * *openblas
+    - libblas
+    - libcblas 
+    - liblapack 
     - libopenblas
     - cffi
     - pip
@@ -46,9 +46,10 @@ requirements:
     - ipython
     - root_base
     - gsl
-    - libblas * *openblas
-    - libcblas * *openblas
-    - liblapack * *openblas
+    - blis
+    - libblas
+    - libcblas 
+    - liblapack 
     - libopenblas
     - scipy
     - numpy
