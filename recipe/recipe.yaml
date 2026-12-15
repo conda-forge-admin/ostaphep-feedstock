@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: OstapHEP
-  version: "3.8.6.38"
+  version: "3.8.6.40"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/OstapHEP/ostap/archive/v${{ version }}.tar.gz
-  sha256: f19bc46afd68a7f9bf7dfabd5e6b78ec59c40884869b128a600c77ae419b17cc
+  sha256: a5e693e3093e6cd0b79ca39a816a75596810a36bb3f4aac210fc36c7e3635c6b
   target_directory: ostap
 
 build:
